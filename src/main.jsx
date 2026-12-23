@@ -100,7 +100,7 @@ function App() {
       <div className="innings-list">{(selected.score||[]).map((s,i)=><div className="innings" key={i}><span>{s.inning || `INNINGS ${i+1}`}</span><strong>{fmtScore(s)}</strong></div>)}</div>
       <div className="scorecard-content"><div className="eyebrow"><span className="eyebrow-line"/> FULL SCORECARD</div>
         {scoreLoading && <div className="empty compact"><div className="loader"/>Loading scorecard…</div>}
-        {!scoreLoading && scorecard?._error && <p className="inline-error">{scorecard._error}. Detailed scorecard may not be included in your provider plan for this match.</p>:null}
+        {!scoreLoading && scorecard?._error ? <p className="inline-error">{scorecard._error}. Detailed scorecard may not be included in your provider plan for this match.</p> : null}
         {!scoreLoading && scorecard && !scorecard._error && <Scorecard data={scorecard}/>}
       </div>
     </section></div>}
