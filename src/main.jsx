@@ -62,7 +62,7 @@ function App() {
 
   return <div className="app-shell">
     <header className="topbar">
-      <a className="brand" href="#"><span className="brand-mark"><Activity size={21}/></span><span>GULLY <b>CRICKET</b><small>LIVE SCORE • EVERY BALL MATTERS</small></span></a>
+      <a className="brand" href="#"><span className="brand-mark"><Activity size={21}/></span><span>GULLY <b>CRICKET LIVE</b><small>LIVE SCORE • EVERY BALL MATTERS</small></span></a>
       <div className="top-actions"><span className="api-pill"><span className="pulse"/> LIVE CENTRE</span><button className="icon-btn" onClick={loadMatches} aria-label="Refresh"><RefreshCw size={17}/></button></div>
     </header>
     <main>
